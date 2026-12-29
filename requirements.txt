@@ -1,0 +1,7 @@
+ipykernel
+ipywidgets
+matplotlib
+nbclient
+nbformat
+numpy
+scikit-learn
