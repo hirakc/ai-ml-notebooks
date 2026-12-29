@@ -11,6 +11,10 @@ Small, runnable notebooks that go with the [AI/ML notes](https://hirak.dev/ai-ml
 | [Decision trees](notebooks/decision-trees.ipynb) | [Card](https://hirak.dev/ai-ml-notes/predicting-from-examples/#decision-trees) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/decision-trees.ipynb) |
 | [Support vector machines](notebooks/support-vector-machines.ipynb) | [Card](https://hirak.dev/ai-ml-notes/predicting-from-examples/#support-vector-machines) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/support-vector-machines.ipynb) |
 | [Ensembles](notebooks/ensembles.ipynb) | [Card](https://hirak.dev/ai-ml-notes/predicting-from-examples/#ensembles) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/ensembles.ipynb) |
+| [K-means clustering](notebooks/k-means.ipynb) | [Card](https://hirak.dev/ai-ml-notes/finding-patterns/#k-means) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/k-means.ipynb) |
+| [Hierarchical clustering](notebooks/hierarchical-clustering.ipynb) | [Card](https://hirak.dev/ai-ml-notes/finding-patterns/#hierarchical-clustering) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/hierarchical-clustering.ipynb) |
+| [PCA](notebooks/pca.ipynb) | [Card](https://hirak.dev/ai-ml-notes/finding-patterns/#pca) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/pca.ipynb) |
+| [Recommendations](notebooks/recommendations.ipynb) | [Card](https://hirak.dev/ai-ml-notes/finding-patterns/#recommendations) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/recommendations.ipynb) |
 
 Running code in Colab needs a Google account. The data in every notebook is made up.
 
