@@ -6,6 +6,11 @@ Small, runnable notebooks that go with the [AI/ML notes](https://hirak.dev/ai-ml
 |---|---|---|
 | [Overfitting](notebooks/overfitting.ipynb) | [Card](https://hirak.dev/ai-ml-notes/core-ideas/#overfitting) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/overfitting.ipynb) |
 | [Measuring a model](notebooks/measuring-a-model.ipynb) | [Card](https://hirak.dev/ai-ml-notes/core-ideas/#measuring-a-model) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/measuring-a-model.ipynb) |
+| [Linear regression](notebooks/linear-regression.ipynb) | [Card](https://hirak.dev/ai-ml-notes/predicting-from-examples/#linear-regression) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/linear-regression.ipynb) |
+| [K-nearest neighbours](notebooks/k-nearest-neighbours.ipynb) | [Card](https://hirak.dev/ai-ml-notes/predicting-from-examples/#k-nearest-neighbours) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/k-nearest-neighbours.ipynb) |
+| [Decision trees](notebooks/decision-trees.ipynb) | [Card](https://hirak.dev/ai-ml-notes/predicting-from-examples/#decision-trees) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/decision-trees.ipynb) |
+| [Support vector machines](notebooks/support-vector-machines.ipynb) | [Card](https://hirak.dev/ai-ml-notes/predicting-from-examples/#support-vector-machines) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/support-vector-machines.ipynb) |
+| [Ensembles](notebooks/ensembles.ipynb) | [Card](https://hirak.dev/ai-ml-notes/predicting-from-examples/#ensembles) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/ensembles.ipynb) |
 
 Running code in Colab needs a Google account. The data in every notebook is made up.
 
