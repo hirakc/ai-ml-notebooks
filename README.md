@@ -65,3 +65,7 @@ Every notebook is run from top to bottom on each change and once a week, with th
 ```bash
 python check.py
 ```
+
+## Licence
+
+[MIT](LICENSE). Use the code as you like, and keep the copyright notice.
