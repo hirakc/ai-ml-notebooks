@@ -15,6 +15,8 @@ Small, runnable notebooks that go with the [AI/ML notes](https://hirak.dev/ai-ml
 | [Hierarchical clustering](notebooks/hierarchical-clustering.ipynb) | [Card](https://hirak.dev/ai-ml-notes/finding-patterns/#hierarchical-clustering) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/hierarchical-clustering.ipynb) |
 | [PCA](notebooks/pca.ipynb) | [Card](https://hirak.dev/ai-ml-notes/finding-patterns/#pca) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/pca.ipynb) |
 | [Recommendations](notebooks/recommendations.ipynb) | [Card](https://hirak.dev/ai-ml-notes/finding-patterns/#recommendations) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/recommendations.ipynb) |
+| [Hypothesis testing](notebooks/hypothesis-testing.ipynb) | [Card](https://hirak.dev/ai-ml-notes/experiments/#hypothesis-testing) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/hypothesis-testing.ipynb) |
+| [A/B testing](notebooks/ab-testing.ipynb) | [Card](https://hirak.dev/ai-ml-notes/experiments/#ab-testing) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/ab-testing.ipynb) |
 
 Running code in Colab needs a Google account. The data in every notebook is made up.
 
