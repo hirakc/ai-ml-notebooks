@@ -27,6 +27,17 @@ Small, runnable notebooks that go with the [AI/ML notes](https://hirak.dev/ai-ml
 | [Transfer learning](notebooks/transfer-learning.ipynb) | [Card](https://hirak.dev/ai-ml-notes/images/#transfer-learning) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/transfer-learning.ipynb) |
 | [Autoencoders](notebooks/autoencoders.ipynb) | [Card](https://hirak.dev/ai-ml-notes/images/#autoencoders) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/autoencoders.ipynb) |
 | [GANs](notebooks/gans.ipynb) | [Card](https://hirak.dev/ai-ml-notes/images/#gans) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/gans.ipynb) |
+| [Time series](notebooks/time-series.ipynb) | [Card](https://hirak.dev/ai-ml-notes/sequences/#time-series) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/time-series.ipynb) |
+| [Recurrent networks](notebooks/rnn.ipynb) | [Card](https://hirak.dev/ai-ml-notes/sequences/#rnn) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/rnn.ipynb) |
+| [LSTM and GRU](notebooks/lstm-and-gru.ipynb) | [Card](https://hirak.dev/ai-ml-notes/sequences/#lstm-and-gru) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/lstm-and-gru.ipynb) |
+| [Speech](notebooks/speech.ipynb) | [Card](https://hirak.dev/ai-ml-notes/sequences/#speech) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/speech.ipynb) |
+| [Attention](notebooks/attention.ipynb) | [Card](https://hirak.dev/ai-ml-notes/transformers/#attention) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/attention.ipynb) |
+| [Queries, keys and values](notebooks/queries-keys-values.ipynb) | [Card](https://hirak.dev/ai-ml-notes/transformers/#queries-keys-values) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/queries-keys-values.ipynb) |
+| [Multi-head attention](notebooks/multi-head-attention.ipynb) | [Card](https://hirak.dev/ai-ml-notes/transformers/#multi-head-attention) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/multi-head-attention.ipynb) |
+| [Word order](notebooks/word-order.ipynb) | [Card](https://hirak.dev/ai-ml-notes/transformers/#word-order) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/word-order.ipynb) |
+| [The transformer block](notebooks/transformer-block.ipynb) | [Card](https://hirak.dev/ai-ml-notes/transformers/#transformer-block) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/transformer-block.ipynb) |
+| [Encoders and decoders](notebooks/encoders-and-decoders.ipynb) | [Card](https://hirak.dev/ai-ml-notes/transformers/#encoders-and-decoders) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/encoders-and-decoders.ipynb) |
+| [Training and generating text](notebooks/generating-text.ipynb) | [Card](https://hirak.dev/ai-ml-notes/transformers/#generating-text) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/generating-text.ipynb) |
 
 Running code in Colab needs a Google account. The data in every notebook is made up.
 
