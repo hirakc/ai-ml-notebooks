@@ -41,6 +41,10 @@ Small, runnable notebooks that go with the [AI/ML notes](https://hirak.dev/ai-ml
 | [Tokens](notebooks/tokens.ipynb) | [Card](https://hirak.dev/ai-ml-notes/text-basics/#tokens) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/tokens.ipynb) |
 | [Bag of words](notebooks/bag-of-words.ipynb) | [Card](https://hirak.dev/ai-ml-notes/text-basics/#bag-of-words) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/bag-of-words.ipynb) |
 | [Word embeddings](notebooks/word-embeddings.ipynb) | [Card](https://hirak.dev/ai-ml-notes/text-basics/#word-embeddings) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/word-embeddings.ipynb) |
+| [Hugging Face](notebooks/hugging-face.ipynb) | [Card](https://hirak.dev/ai-ml-notes/using-llms/#hugging-face) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/hugging-face.ipynb) |
+| [Prompting](notebooks/prompting.ipynb) | [Card](https://hirak.dev/ai-ml-notes/using-llms/#prompting) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/prompting.ipynb) |
+| [RAG](notebooks/rag.ipynb) | [Card](https://hirak.dev/ai-ml-notes/using-llms/#rag) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/rag.ipynb) |
+| [Checking the output](notebooks/checking-output.ipynb) | [Card](https://hirak.dev/ai-ml-notes/using-llms/#checking-output) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/checking-output.ipynb) |
 
 Running code in Colab needs a Google account. The data in every notebook is made up.
 
