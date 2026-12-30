@@ -19,5 +19,6 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu # much smaller than the GPU build
       - run: pip install -r requirements.txt
       - run: python check.py

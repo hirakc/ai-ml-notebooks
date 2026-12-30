@@ -17,6 +17,11 @@ Small, runnable notebooks that go with the [AI/ML notes](https://hirak.dev/ai-ml
 | [Recommendations](notebooks/recommendations.ipynb) | [Card](https://hirak.dev/ai-ml-notes/finding-patterns/#recommendations) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/recommendations.ipynb) |
 | [Hypothesis testing](notebooks/hypothesis-testing.ipynb) | [Card](https://hirak.dev/ai-ml-notes/experiments/#hypothesis-testing) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/hypothesis-testing.ipynb) |
 | [A/B testing](notebooks/ab-testing.ipynb) | [Card](https://hirak.dev/ai-ml-notes/experiments/#ab-testing) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/ab-testing.ipynb) |
+| [The perceptron](notebooks/perceptron.ipynb) | [Card](https://hirak.dev/ai-ml-notes/neural-networks/#perceptron) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/perceptron.ipynb) |
+| [Layers](notebooks/layers.ipynb) | [Card](https://hirak.dev/ai-ml-notes/neural-networks/#layers) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/layers.ipynb) |
+| [Gradient descent](notebooks/gradient-descent.ipynb) | [Card](https://hirak.dev/ai-ml-notes/neural-networks/#gradient-descent) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/gradient-descent.ipynb) |
+| [Backpropagation](notebooks/backpropagation.ipynb) | [Card](https://hirak.dev/ai-ml-notes/neural-networks/#backpropagation) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/backpropagation.ipynb) |
+| [Training tricks](notebooks/training-tricks.ipynb) | [Card](https://hirak.dev/ai-ml-notes/neural-networks/#training-tricks) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/training-tricks.ipynb) |
 
 Running code in Colab needs a Google account. The data in every notebook is made up.
 
