@@ -38,6 +38,9 @@ Small, runnable notebooks that go with the [AI/ML notes](https://hirak.dev/ai-ml
 | [The transformer block](notebooks/transformer-block.ipynb) | [Card](https://hirak.dev/ai-ml-notes/transformers/#transformer-block) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/transformer-block.ipynb) |
 | [Encoders and decoders](notebooks/encoders-and-decoders.ipynb) | [Card](https://hirak.dev/ai-ml-notes/transformers/#encoders-and-decoders) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/encoders-and-decoders.ipynb) |
 | [Training and generating text](notebooks/generating-text.ipynb) | [Card](https://hirak.dev/ai-ml-notes/transformers/#generating-text) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/generating-text.ipynb) |
+| [Tokens](notebooks/tokens.ipynb) | [Card](https://hirak.dev/ai-ml-notes/text-basics/#tokens) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/tokens.ipynb) |
+| [Bag of words](notebooks/bag-of-words.ipynb) | [Card](https://hirak.dev/ai-ml-notes/text-basics/#bag-of-words) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/bag-of-words.ipynb) |
+| [Word embeddings](notebooks/word-embeddings.ipynb) | [Card](https://hirak.dev/ai-ml-notes/text-basics/#word-embeddings) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/word-embeddings.ipynb) |
 
 Running code in Colab needs a Google account. The data in every notebook is made up.
 
