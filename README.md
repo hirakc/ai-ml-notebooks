@@ -45,6 +45,9 @@ Small, runnable notebooks that go with the [AI/ML notes](https://hirak.dev/ai-ml
 | [Prompting](notebooks/prompting.ipynb) | [Card](https://hirak.dev/ai-ml-notes/using-llms/#prompting) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/prompting.ipynb) |
 | [RAG](notebooks/rag.ipynb) | [Card](https://hirak.dev/ai-ml-notes/using-llms/#rag) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/rag.ipynb) |
 | [Checking the output](notebooks/checking-output.ipynb) | [Card](https://hirak.dev/ai-ml-notes/using-llms/#checking-output) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/checking-output.ipynb) |
+| [Making models smaller](notebooks/making-models-smaller.ipynb) | [Card](https://hirak.dev/ai-ml-notes/shipping-models/#making-models-smaller) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/making-models-smaller.ipynb) |
+| [Explaining a decision](notebooks/explaining-a-decision.ipynb) | [Card](https://hirak.dev/ai-ml-notes/shipping-models/#explaining-a-decision) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/explaining-a-decision.ipynb) |
+| [Deploying a model](notebooks/deploying-a-model.ipynb) | [Card](https://hirak.dev/ai-ml-notes/shipping-models/#deploying-a-model) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/deploying-a-model.ipynb) |
 
 Running code in Colab needs a Google account. The data in every notebook is made up.
 

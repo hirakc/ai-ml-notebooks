@@ -1,5 +1,8 @@
+fastapi
+httpx
 ipykernel
 ipywidgets
+joblib
 matplotlib
 nbclient
 nbformat
