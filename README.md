@@ -22,6 +22,11 @@ Small, runnable notebooks that go with the [AI/ML notes](https://hirak.dev/ai-ml
 | [Gradient descent](notebooks/gradient-descent.ipynb) | [Card](https://hirak.dev/ai-ml-notes/neural-networks/#gradient-descent) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/gradient-descent.ipynb) |
 | [Backpropagation](notebooks/backpropagation.ipynb) | [Card](https://hirak.dev/ai-ml-notes/neural-networks/#backpropagation) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/backpropagation.ipynb) |
 | [Training tricks](notebooks/training-tricks.ipynb) | [Card](https://hirak.dev/ai-ml-notes/neural-networks/#training-tricks) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/training-tricks.ipynb) |
+| [Convolution](notebooks/convolution.ipynb) | [Card](https://hirak.dev/ai-ml-notes/images/#convolution) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/convolution.ipynb) |
+| [CNN designs](notebooks/cnn-designs.ipynb) | [Card](https://hirak.dev/ai-ml-notes/images/#cnn-designs) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/cnn-designs.ipynb) |
+| [Transfer learning](notebooks/transfer-learning.ipynb) | [Card](https://hirak.dev/ai-ml-notes/images/#transfer-learning) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/transfer-learning.ipynb) |
+| [Autoencoders](notebooks/autoencoders.ipynb) | [Card](https://hirak.dev/ai-ml-notes/images/#autoencoders) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/autoencoders.ipynb) |
+| [GANs](notebooks/gans.ipynb) | [Card](https://hirak.dev/ai-ml-notes/images/#gans) | [Open in Colab](https://colab.research.google.com/github/hirakc/ai-ml-notebooks/blob/main/notebooks/gans.ipynb) |
 
 Running code in Colab needs a Google account. The data in every notebook is made up.
 
